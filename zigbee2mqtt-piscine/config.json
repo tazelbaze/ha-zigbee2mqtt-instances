@@ -23,6 +23,7 @@
   "ingress": true,
   "timeout": 30,
   "panel_icon": "mdi:zigbee",
+  "panel_title": "Z2M Piscine",
   "map": [
     {
       "type": "share",
